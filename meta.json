@@ -1,0 +1,44 @@
+{
+ "id": "w047",
+ "repo": "bunchomei-no-shoseki",
+ "repository": "https://github.com/boku-kai/bunchomei-no-shoseki",
+ "title": "文徴明の書跡",
+ "writer": "文徴明",
+ "script": "",
+ "era": "明",
+ "country": "中国",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [
+  {
+   "file": "images/01.jpg",
+   "thumb": "thumbs/01.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Wen_Zhengming_%E6%96%87%E5%BE%B5%E6%98%8E_-_Poems_-_y1976-49_-_Princeton_University_Art_Museum.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Wen_Zhengming_%E6%96%87%E5%BE%B5%E6%98%8E_-_Poems_-_y1976-49_-_Princeton_University_Art_Museum.jpg",
+   "width": 2000,
+   "height": 1010,
+   "license": "Public domain",
+   "artist": "Wen Zhengming",
+   "credit": "Princeton Art Museum",
+   "description": "",
+   "date": ""
+  },
+  {
+   "file": "images/02.jpg",
+   "thumb": "thumbs/02.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Wen_Zhengming_%E6%96%87%E5%BE%B5%E6%98%8E_-_Letter_-_1998-77_i_-_Princeton_University_Art_Museum.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/4/43/Wen_Zhengming_%E6%96%87%E5%BE%B5%E6%98%8E_-_Letter_-_1998-77_i_-_Princeton_University_Art_Museum.jpg",
+   "width": 3839,
+   "height": 6363,
+   "license": "Public domain",
+   "artist": "Wen Zhengming",
+   "credit": "Princeton Art Museum",
+   "description": "",
+   "date": ""
+  }
+ ],
+ "books": []
+}
